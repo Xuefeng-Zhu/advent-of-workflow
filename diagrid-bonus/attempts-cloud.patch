@@ -1,0 +1,14 @@
+--- a/attempts.py
++++ b/attempts.py
+@@ -1 +1,2 @@
++import os
+ from datetime import timedelta
+@@ -13,5 +14,6 @@
+     # Each key belongs to one activity with serial retry attempts.
++    store = os.environ.get("ADVENT_STATESTORE", "statestore")
+     with DaprClient() as client:
+-        count = int(client.get_state("statestore", key).data or 0) + 1
+-        client.save_state("statestore", key, str(count))
++        count = int(client.get_state(store, key).data or 0) + 1
++        client.save_state(store, key, str(count))
+         return count
