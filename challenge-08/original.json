@@ -1,0 +1,1 @@
+{"state":"COMPLETED","phase":"launched","output":{"status":"launched","stages":[{"stage":"fuel","status":"complete"},{"stage":"align-gyros","status":"complete"},{"stage":"warm-engines","status":"complete"},{"stage":"ignite","status":"complete"}],"stagesCompleted":4}}
